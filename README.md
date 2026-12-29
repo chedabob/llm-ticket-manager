@@ -129,3 +129,7 @@ npm run test:browser  # needs Google Chrome
 | `src/web` | The React app |
 
 Built with TypeScript, Hono, SQLite, server-sent events, React and Vite.
+
+## License
+
+[MIT](LICENSE)
