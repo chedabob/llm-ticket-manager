@@ -1,0 +1,22 @@
+# Your tickets and attachments
+data/
+
+# JIRA exports
+*.csv
+
+# Installed and built files
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Test output
+test-results/
+playwright-report/
+
+# Local settings, secrets and logs
+.env
+.env.*
+.claude/settings.local.json
+*.log
+.DS_Store

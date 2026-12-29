@@ -1,0 +1,46 @@
+# Agent names. One person per line, in two groups; agents are dealt from each group in turn.
+# Agents go by first name, so every first name must be different. Restart the app after editing.
+
+[women]
+Ada Lovelace
+Grace Hopper
+Katherine Johnson
+Dorothy Vaughan
+Mary Jackson
+Hedy Lamarr
+Joan Clarke
+Jean Bartik
+Betty Holberton
+Kay McNulty
+Frances Allen
+Karen Spärck Jones
+Evelyn Boyd Granville
+Annie Easley
+Kathleen Booth
+Beatrice Worsley
+Ida Rhodes
+Thelma Estrin
+Marlyn Meltzer
+Ruth Teitelbaum
+
+[men]
+Alan Turing
+John von Neumann
+Dennis Ritchie
+Edsger Dijkstra
+Douglas Engelbart
+Charles Babbage
+George Boole
+Konrad Zuse
+Tommy Flowers
+Niklaus Wirth
+Jerry Lawson
+Seymour Cray
+Jack Kilby
+Robert Noyce
+Gordon Moore
+Clarence Ellis
+Vannevar Bush
+Herman Hollerith
+Larry Tesler
+Gary Kildall
